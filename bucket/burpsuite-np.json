@@ -2,12 +2,12 @@
     "description": "The leading toolkit for web security testing.",
     "homepage": "https://portswigger.net/",
     "license": "Proprietary",
-    "version": "2026.11.2",
+    "version": "2026.11.3",
     "notes": "需要自行注册",
     "architecture": {
         "64bit": {
-            "url": "https://portswigger-cdn.net/burp/releases/download?product=pro&version=2026.11.2&type=WindowsX64",
-            "hash": "886f405209f9ce695c2bcf692eff4a2474c4f00e3bd23035fd10d3d7d732491a"
+            "url": "https://portswigger-cdn.net/burp/releases/download?product=pro&version=2026.11.3&type=WindowsX64",
+            "hash": "f59215dc3554c0009b32cc4b735b9bf72509bccd879f8b642bda6cffc2a9a33f"
         }
     },
     "installer": {
